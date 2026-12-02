@@ -1,3 +1,20 @@
+//
+//                   __       __
+//                  /  \.~~~./  \
+//                  \   (   )   /
+//             ______'~~~'~'~~~'______
+//            |            ||          |
+//            |            ||          |
+//            |____________||__________|
+//            |            ||          |
+//            |            ||          |
+//            |            ||          |
+//            |____________||__________|
+//
+//   Falinn glaðningur: Jólapakkinn.
+//   Ein gáta á dag, 1.–24. desember. Engar svindlslóðir í pakkanum, því miður.
+//
+
 import puzzles from "./puzzles.mjs";
 
 const FIRST_DAY = "2026-12-01";
